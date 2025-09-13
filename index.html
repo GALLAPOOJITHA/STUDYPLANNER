@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Smart Study Planner</h1>
+
+    <!-- Progress Bar -->
+    <div class="progress-container">
+      <p>Progress: <span id="progressText">0%</span></p>
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+    </div>
+
+    <!-- Task Form -->
+    <div class="task-form">
+      <input type="text" id="title" placeholder="Task Title" required>
+      <input type="date" id="deadline" required>
+      <button onclick="addTask()">➕ Add Task</button>
+    </div>
+
+    <!-- Filter -->
+    <div class="filter">
+      <button onclick="filterTasks('all')">All</button>
+      <button onclick="filterTasks('pending')">Pending</button>
+      <button onclick="filterTasks('completed')">Completed</button>
+    </div>
+
+    <!-- Task List -->
+    <h2>Your Tasks</h2>
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
